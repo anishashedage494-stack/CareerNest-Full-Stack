@@ -1,0 +1,17 @@
+I'm excited to share my full-stack project: CareerNest – Career & Application Tracker 🚀
+
+I built CareerNest to make job searching more organized. It allows users to add and manage job applications, track interview stages, search opportunities, and view progress through a clean dashboard.
+
+🛠 Tech Stack:
+• React.js
+• Java
+• Spring Boot
+• Spring Data JPA
+• MySQL
+• REST APIs
+
+This project helped me strengthen my understanding of frontend development, backend development, CRUD operations, API integration, database connectivity, and responsive UI design.
+
+I'm grateful for every learning opportunity and excited to keep building, improving, and growing as a Full Stack Developer.
+
+#FullStackDeveloper #ReactJS #Java #SpringBoot #MySQL #WebDevelopment #ProjectShowcase
